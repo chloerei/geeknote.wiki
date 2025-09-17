@@ -57,6 +57,8 @@ Create file .env with content:
 SECRET_KEY_BASE=xxx
 ```
 
+You can see more ENV in `.env.example` .
+
 ### Boot server
 
 Run command:
